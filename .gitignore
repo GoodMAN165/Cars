@@ -1,0 +1,13 @@
+# Окружение и кэш
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Результаты сборки PyInstaller
+build/
+dist/
+*.spec
